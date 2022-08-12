@@ -4,6 +4,13 @@
 ###  Class constructor: Lidar()
 **Description:** This class extends the `RPLidar` class defined in the `@tsofist\rplidar` package (driver core).
 
+**Usage example:**
+
+```
+const Lidar  = require('Lidar')
+const lidar = new Lidar()
+```
+
 ### connect()
 **Description:** Creates a connection with the Lidar device.
 
@@ -16,9 +23,6 @@
 **Usage example:**
 
 ```
-const Lidar  = require('Lidar')
-const lidar = new Lidar()
-
 try {
   const msg = await lidar.connect()
   console.log(msg)
@@ -39,9 +43,6 @@ try {
 **Usage example:**
 
 ```
-const Lidar  = require('Lidar')
-const lidar = new Lidar()
-
 try {
   const msg = await lidar.disconnect()
   console.log(msg)
@@ -62,9 +63,6 @@ try {
 **Usage example:**
 
 ```
-const Lidar  = require('Lidar')
-const lidar = new Lidar()
-
 try {
   const msg = await lidar.startMotor()
   console.log(msg)
