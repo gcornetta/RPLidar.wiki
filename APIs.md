@@ -193,3 +193,62 @@ try {
 }
 ```
 
+### getHealth()
+**Description:** Gets a status code with device health (OK, warning, error).
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the device health.* If the command is successful the status code with device health is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const health = await lidar.getHealth()
+  console.log(health)
+} catch (e) {
+  console.error(e)
+}
+```
+
+### getSampleRates()
+**Description:** Gets an array with the device available sampling rates.
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the supported sampling rates.* If the command is successful an array with the sample rates supported by the device is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const sample_rates = await lidar.getSampleRates()
+  console.log(sample_rates)
+} catch (e) {
+  console.error(e)
+}
+```
+
+### getScanModes()
+**Description:** Gets the scan modes supported by the device.
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the supported scan modes.* If the command is successful an array with the scan modes supported by the device is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const scan_modes = await lidar.getScanModes()
+  console.log(scan_modes)
+} catch (e) {
+  console.error(e)
+}
+```
