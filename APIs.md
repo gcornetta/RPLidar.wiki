@@ -2,23 +2,18 @@
 ## RP Lidar APIs Documentation
 
 ###  Class constructor: Lidar()
-**Description:** This is simply a wrapper around the `RPLidar` object defined in the `@tsofist\rplidar`package with the driver core
+**Description:** This class extends the `RPLidar` class defined in the `@tsofist\rplidar` package (driver core).
 
-### core()
-**Description:** *Getter method**
+### connect()
+**Description:** Creates a connection with the Lidar device.
 
-**Returns:** *A JavaScript object with the core device driver.*
+**Parameters:** *None.*
 
+**Returns:** *A Promise object with the connection to the device.* If the connection is successfull a success message is returned with the path of the serial port to whom the Lidar is connected. 
 
-
-### readADCDifferential(chP, chN, pga, sps)
-1. `chP`: the positive channel
-2. `chN`: the negative channel
-3. `pga`: the programmable gain of the ADC
-4. `sps`: the number of samples per second
+**Errors thrown:** 
 
 
-Gets a differential ADC reading from channels `chP` and `chN` in mV. The `pga` must be given in mV. Refer to the IC datasheet for the supported values.
 
 
 
