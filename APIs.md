@@ -27,6 +27,48 @@ try {
 }
 ```
 
+### disconnect()
+**Description:** Closes the connection with the Lidar device.
 
+**Parameters:** *None.*
 
+**Returns:** *A Promise object with the connection to the device.* If the disconnection is successful a success message is returned (the promise is resolved if the diconnection is successful). 
 
+**Errors thrown:**  This method throws an error message if the device is already disconnected or if a disconnection error happens.
+
+**Usage example:**
+
+```
+const Lidar  = require('Lidar')
+const lidar = new Lidar()
+
+try {
+  const msg = await lidar.disconnect()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
+```
+
+### startMotor()
+**Description:** Starts spinning the Lidar (note that by default the Lidar is spinning until stopped).
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the connection to the device.* If the command is successful a success message is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if the device is not connected or if a command execution error happens.
+
+**Usage example:**
+
+```
+const Lidar  = require('Lidar')
+const lidar = new Lidar()
+
+try {
+  const msg = await lidar.startMotor()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
+```
