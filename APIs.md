@@ -16,7 +16,15 @@
 **Usage example:**
 
 ```
-x
+const Lidar  = require('Lidar')
+const lidar = new Lidar()
+
+try {
+  const msg = await lidar.connect()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
 ```
 
 
