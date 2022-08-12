@@ -137,7 +137,7 @@ try {
 }
 ```
 
-### delay(n: <number>)
+### delay(n: \<number\>)
 **Description:** Generates an arbitrary delay of `n` milliseconds.
 
 **Parameters:** `n`, type: `number` (the delay in milliseconds)
@@ -173,7 +173,7 @@ try {
 }
 ```
 
-### getScanSpeed(s: <String>)
+### getScanSpeed(s: \<String\>)
 **Description:** Gets the scan speed of the device (in RPM or Hz).
 
 **Parameters:** `s`, type: `String, default value: `rpm`, allowed values: `(rpm | hz)`. The speed format (revolutions per minutes or Hertz). **In the case of unknown speed format, the method will return the scan speed in RPM**.
