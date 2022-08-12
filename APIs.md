@@ -9,10 +9,15 @@
 
 **Parameters:** *None.*
 
-**Returns:** *A Promise object with the connection to the device.* If the connection is successfull a success message is returned with the path of the serial port to whom the Lidar is connected. 
+**Returns:** *A Promise object with the connection to the device.* If the connection is successful a success message is returned with the path of the serial port to whom the Lidar is connected (the promise is resolved if the connection is successful). 
 
-**Errors thrown:** 
+**Errors thrown:**  This method throws an error message if the device is already connected or if a connection error happens.
 
+**Usage example:**
+
+```
+x
+```
 
 
 
