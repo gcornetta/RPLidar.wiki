@@ -136,3 +136,19 @@ try {
   console.error(e)
 }
 ```
+
+### delay(n: <number>)
+**Description:** Generates an arbitrary delay of `n` milliseconds.
+
+**Parameters:** `n`, type: `number` (the delay in milliseconds)
+
+**Returns:** *A resolved Promise object after the desired delay. 
+
+**Errors thrown:**  *Node*.
+
+**Usage example:**
+
+```
+// wait for one second
+await delay(1000)
+```
