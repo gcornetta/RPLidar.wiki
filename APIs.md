@@ -70,3 +70,69 @@ try {
   console.error(e)
 }
 ```
+
+### stopMotor()
+**Description:** Stops spinning the Lidar.
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the connection to the device.* If the command is successful a success message is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if the device is not connected or if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const msg = await lidar.stopMotor()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
+```
+
+### startScan()
+**Description:** Starts scanning. For every sample acquisition an event `scan:sample` is generated. Sampled data can be captured using an event listener with the instance of the `Lidar` object:
+
+```
+lidar.on('scan:sample', (sample) => {
+  console.log(sample)
+})
+```
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the connection to the device.* If the command is successful a success message is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if the device is not spinning (i.e., the motor is stopped) or if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const msg = await lidar.startScan()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
+```
+
+### stopScan()
+**Description:** Stops scanning.
+
+**Parameters:** *None.*
+
+**Returns:** *A Promise object with the connection to the device.* If the command is successful a success message is returned (the promise is resolved if the command is successful). 
+
+**Errors thrown:**  This method throws an error message if the device is not spinning (i.e., the motor is stopped) or if a command execution error happens.
+
+**Usage example:**
+
+```
+try {
+  const msg = await lidar.stopScan()
+  console.log(msg)
+} catch (e) {
+  console.error(e)
+}
+```
