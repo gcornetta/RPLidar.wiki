@@ -6,6 +6,7 @@
 
 ### core()
 **Description:** *Getter method**
+
 **Returns:** *A JavaScript object with the core device driver.*
 
 
