@@ -176,7 +176,7 @@ try {
 ### getScanSpeed(s: \<String\>)
 **Description:** Gets the scan speed of the device (in RPM or Hz).
 
-**Parameters:** `s`, type: `String, default value: `rpm`, allowed values: `(rpm | hz)`. The speed format (revolutions per minutes or Hertz). **In the case of unknown speed format, the method will return the scan speed in RPM**.
+**Parameters:** `s`, type: `String`, default value: `rpm`, allowed values: `(rpm | hz)`. The speed format (revolutions per minutes or Hertz). **In the case of unknown speed format, the method will return the scan speed in RPM**.
 
 **Returns:** *A Promise object with the device scan speed.* If the command is successful the scan speed is returned (the promise is resolved if the command is successful). 
 
